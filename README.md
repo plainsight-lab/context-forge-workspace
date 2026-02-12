@@ -117,4 +117,4 @@ Licensed under the Apache License, Version 2.0. See [LICENSE](LICENSE) and [NOTI
 
 ## Copyright
 
-Copyright (c) 2026 PlainSight Labs
+Copyright (c) 2026 PlainSight Lab
